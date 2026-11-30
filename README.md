@@ -49,31 +49,31 @@ See [installation and troubleshooting](docs/INSTALLATION.md) for manual copying,
 
 ## Commands
 
-Use the prefix your host supports. The names below are also routes understood by the master. Ask `youtube-god help` for a catalogue.
+Use the prefix your host supports, then describe the job in ordinary language. For example, `$yt-hooks Give me three openings for this outline` asks for a specific writing task. You do not need to memorize flags or run every command in sequence. The names below are also routes understood by the master. Ask `youtube-god help` for a catalogue.
 
-| Command | What it does |
-|---|---|
-| `youtube-god` | Routes your request to the relevant shared guidance; lists commands with `help` |
-| `yt-channel` | Creates, selects, inspects or updates independent channel profiles |
-| `yt-voice` | Defines narrator/presenter voice from your preferences or samples |
-| `yt-niche` | Evaluates niche demand, competition, opportunities and feasibility |
-| `yt-position` | Develops audience promise, differentiation, pillars and identity |
-| `yt-ideas` | Generates or prioritizes original video premises and angles |
-| `yt-viral` | Studies comparable observed outliers and competitors; no viral forecast |
-| `yt-analyze` | Breaks down reference transcripts, videos or packaging within evidence limits |
-| `yt-story` | Develops characters, conflict, causal beats and earned endings |
-| `yt-hooks` | Creates or critiques spoken openings, narrative hooks and visual hook briefs |
-| `yt-script` | Writes or revises outlines, full scripts, narration or a requested portion |
-| `yt-package` | Develops paired titles and thumbnail concept briefs |
-| `yt-plan` | Builds a feasible production/content plan around actual capacity |
-| `yt-shorts` | Adapts longer material into self-contained Shorts |
-| `yt-edit` | Suggests script/transcript cuts, rewrites and pacing changes |
-| `yt-seo` | Drafts accurate descriptions, tags and search-facing text |
-| `yt-chapters` | Drafts useful section labels and checks available timestamps |
-| `yt-comment` | Finds audience requests/themes and drafts replies without posting |
-| `yt-retention` | Interprets retention curves/exports and proposes a useful test |
-| `yt-analytics` | Interprets reach, CTR, engagement, audience and revenue observations |
-| `yt-audit` | Produces a prioritized channel review from inspectable evidence |
+| Command | When to use it | What it helps you produce |
+|---|---|---|
+| [`youtube-god`](docs/COMMANDS.md#youtube-god) | You know the problem but are unsure which command fits | Routes the request to the relevant guidance. `help` lists the available tasks; guided mode helps you make decisions stage by stage. |
+| [`yt-channel`](docs/COMMANDS.md#yt-channel) | You are starting a channel, switching channels or changing saved preferences | A separate profile for each channel's audience, niche, language, formats and constraints. It manages workspace settings, not your YouTube account. |
+| [`yt-voice`](docs/COMMANDS.md#yt-voice) | Your scripts sound inconsistent or you want to define a narrator | A writing guide covering tone, sentence rhythm, vocabulary and point of view, grounded in your preferences or samples. It guides wording rather than generating audio. |
+| [`yt-niche`](docs/COMMANDS.md#yt-niche) | You are deciding whether a subject area is worth pursuing | A recommendation based on available demand, competition, underserved needs and production feasibility, with uncertainties and a practical validation test. |
+| [`yt-position`](docs/COMMANDS.md#yt-position) | You have a niche but need a reason viewers should choose your channel | A clear audience promise, a distinctive angle and recurring topic categories. Optional names, descriptions and visual-identity guidance support that direction. |
+| [`yt-ideas`](docs/COMMANDS.md#yt-ideas) | You need original episode concepts or help choosing between them | Video premises with a viewer need, distinctive angle, possible hook and payoff, and feasible production approach. Can prioritize a supplied list instead of generating more ideas. |
+| [`yt-viral`](docs/COMMANDS.md#yt-viral) | You want to investigate what is performing unusually well in a niche | A comparison of stronger and typical uploads, observed patterns and opportunities for original work. It studies outliers; it does not predict virality. |
+| [`yt-analyze`](docs/COMMANDS.md#yt-analyze) | You want to learn from a particular video, transcript or thumbnail | A breakdown of inspectable elements such as the opening, structure, pacing or visual promise, plus techniques you can adapt without copying the source. |
+| [`yt-story`](docs/COMMANDS.md#yt-story) | An idea needs a stronger conflict, progression or ending | A treatment or beat map explaining what happens, why each event leads to the next, and how the ending fulfills the setup. Useful before drafting narration. |
+| [`yt-hooks`](docs/COMMANDS.md#yt-hooks) | You need a compelling opening or want to improve one you have | Opening variants or a focused critique of curiosity, clarity, stakes and promise. Can cover spoken wording and visual concepts without rewriting the full video. |
+| [`yt-script`](docs/COMMANDS.md#yt-script) | You are ready to write or revise the actual video | An outline, complete script, clean narration or only the portion requested. Audience, language, voice, truth mode and target runtime shape the draft. |
+| [`yt-package`](docs/COMMANDS.md#yt-package) | You need a title and thumbnail that communicate the video's appeal together | Title/thumbnail concept pairs with explanations of their promise and fit with the content. It can also review existing packaging or focus on titles alone. |
+| [`yt-plan`](docs/COMMANDS.md#yt-plan) | You need to turn ideas into a realistic production schedule | A plan showing tasks, dependencies and publishing cadence within your time, budget and team capacity. It drafts a schedule without scheduling uploads. |
+| [`yt-shorts`](docs/COMMANDS.md#yt-shorts) | You want to adapt a longer piece into shorter videos | Standalone Short concepts or scripts with enough context, a fresh opening and a complete payoff. It recommends adaptations without cutting or rendering media. |
+| [`yt-edit`](docs/COMMANDS.md#yt-edit) | A draft feels repetitive, confusing, slow or uneven | Proposed cuts, rewrites and pacing notes that preserve the intended tone. Timed transcripts can support reviewable cut suggestions, while meaningful pauses can remain. |
+| [`yt-seo`](docs/COMMANDS.md#yt-seo) | Your content is settled and you need descriptions or search-facing text | Accurate, pasteable descriptions, relevant tags and search-oriented wording when useful. Available keyword evidence can inform the draft; rankings are not guaranteed. |
+| [`yt-chapters`](docs/COMMANDS.md#yt-chapters) | Viewers need navigation through a longer video | A timestamp/title list based on actual section boundaries, or provisional section labels for untimed material. Exact timings need timed evidence. |
+| [`yt-comment`](docs/COMMANDS.md#yt-comment) | You want to understand viewer questions, complaints or requests | Audience themes, unanswered questions, possible video angles and optional reply drafts from accessible comments. It does not post replies. |
+| [`yt-retention`](docs/COMMANDS.md#yt-retention) | You want to understand where viewers keep watching or leave | A reading of the supplied retention curve, relevant script/edit context and a proposed experiment. Observed drops are separated from possible causes. |
+| [`yt-analytics`](docs/COMMANDS.md#yt-analytics) | You need to interpret performance beyond one retention curve | An assessment of supplied reach, clicks, viewing, engagement, audience or revenue data, with suitable comparisons and a measurable next test. |
+| [`yt-audit`](docs/COMMANDS.md#yt-audit) | You want a broader review and a short list of priorities | An evidence-based assessment across channel promise, content, packaging and supplied performance data, prioritizing feasible improvements rather than isolated tweaks. |
 
 The [full command reference](docs/COMMANDS.md) explains what to supply, what each command returns, examples and differences between overlapping commands. The machine-readable registry is [commands.json](skills/youtube-god/commands.json).
 
