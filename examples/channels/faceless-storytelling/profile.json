@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "faceless-storytelling",
+  "channel_name": null,
+  "status": "illustrative example; customize before use",
+  "niche": "Self-improvement through fictional stories",
+  "audience": null,
+  "content_language": null,
+  "formats": ["faceless narrated storytelling"],
+  "primary_duration_minutes": [5, 10],
+  "secondary_formats": ["occasional Shorts"],
+  "content_truth_mode": "fiction",
+  "goals": [],
+  "capacity": null,
+  "voice": {"status": "unconfirmed", "point_of_view": null, "tone": [], "samples": [], "avoid": []},
+  "visual_identity": {"status": "unconfirmed", "style": null},
+  "sources_and_references": [],
+  "confirmed_preferences": [],
+  "open_questions": ["Audience", "Publishing language", "Narrator voice", "Production capacity"]
+}

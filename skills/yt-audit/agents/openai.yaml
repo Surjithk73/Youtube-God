@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Channel audit"
+  short_description: "YouTube guidance: Channel audit tasks"
+  default_prompt: "Use $yt-audit to help with this YouTube task."

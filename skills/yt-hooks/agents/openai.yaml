@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Hooks"
+  short_description: "YouTube guidance: Hooks tasks"
+  default_prompt: "Use $yt-hooks to help with this YouTube task."

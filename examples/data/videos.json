@@ -1,0 +1,9 @@
+{
+  "note": "Synthetic sample, not real channel results. All views represent a comparable first-seven-days observation window.",
+  "videos": [
+    {"channel": "Synthetic example", "title": "Example A", "views": 90, "format": "long-form", "age_bucket": "first-7-days"},
+    {"channel": "Synthetic example", "title": "Example B", "views": 100, "format": "long-form", "age_bucket": "first-7-days"},
+    {"channel": "Synthetic example", "title": "Example C", "views": 110, "format": "long-form", "age_bucket": "first-7-days"},
+    {"channel": "Synthetic example", "title": "Example D", "views": 1000, "format": "long-form", "age_bucket": "first-7-days"}
+  ]
+}

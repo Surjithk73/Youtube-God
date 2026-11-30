@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": null,
+  "channel_name": null,
+  "status": "provisional",
+  "niche": null,
+  "audience": null,
+  "content_language": null,
+  "formats": [],
+  "primary_duration_minutes": null,
+  "secondary_formats": [],
+  "content_truth_mode": null,
+  "goals": [],
+  "capacity": null,
+  "voice": {"status": "unconfirmed", "point_of_view": null, "tone": [], "samples": [], "avoid": []},
+  "visual_identity": {"status": "unconfirmed", "style": null},
+  "sources_and_references": [],
+  "confirmed_preferences": [],
+  "open_questions": []
+}

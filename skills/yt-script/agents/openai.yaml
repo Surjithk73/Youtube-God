@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Script"
+  short_description: "YouTube guidance: Script tasks"
+  default_prompt: "Use $yt-script to help with this YouTube task."

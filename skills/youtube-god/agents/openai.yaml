@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God"
+  short_description: "YouTube strategy, writing and evidence-led review"
+  default_prompt: "Use $youtube-god to help with this YouTube task."

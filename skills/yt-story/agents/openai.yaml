@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Story development"
+  short_description: "YouTube guidance: Story development tasks"
+  default_prompt: "Use $yt-story to help with this YouTube task."

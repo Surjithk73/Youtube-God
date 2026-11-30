@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Descriptions and search"
+  short_description: "YouTube guidance: Descriptions and search tasks"
+  default_prompt: "Use $yt-seo to help with this YouTube task."

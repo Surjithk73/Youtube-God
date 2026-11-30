@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "master": "youtube-god",
+  "help": "List commands and their purpose; do not start a workflow.",
+  "commands": [
+    {
+      "command": "yt-script",
+      "aliases": [
+        "script"
+      ],
+      "reference": "references/storytelling.md",
+      "description": "Use when writing or revising a YouTube script, narration, outline or opening. Part of the YouTube God package.",
+      "deliverable": "The requested script or portion, with optional separate visual beats and a declared runtime estimate."
+    },
+    {
+      "command": "yt-package",
+      "aliases": [
+        "package",
+        "title",
+        "titles",
+        "thumbnail"
+      ],
+      "reference": "references/packaging.md",
+      "description": "Use when developing or reviewing paired YouTube titles and thumbnail concepts. Part of the YouTube God package.",
+      "deliverable": "Title/concept pairings or the requested packaging review, with an editorial recommendation."
+    },
+    {
+      "command": "yt-edit",
+      "aliases": [
+        "edit"
+      ],
+      "reference": "references/editing.md",
+      "description": "Use when tightening a script or reviewing transcript edit candidates and pacing. Part of the YouTube God package.",
+      "deliverable": "Proposed cuts/rewrites with actual timing where available; no media edits."
+    },
+    {
+      "command": "yt-comment",
+      "aliases": [
+        "comment",
+        "comments"
+      ],
+      "reference": "references/community.md",
+      "description": "Use when analyzing YouTube comments, audience requests or drafting replies. Part of the YouTube God package.",
+      "deliverable": "The requested audience synthesis, triage or reply drafts; no posting."
+    },
+    {
+      "command": "yt-plan",
+      "aliases": [
+        "plan",
+        "calendar"
+      ],
+      "reference": "references/planning.md",
+      "description": "Use when planning YouTube production or uploads around the creator's actual capacity. Part of the YouTube God package.",
+      "deliverable": "A feasible plan and dependencies without imposed output quotas."
+    },
+    {
+      "command": "yt-viral",
+      "aliases": [
+        "viral",
+        "competitors",
+        "outliers"
+      ],
+      "reference": "references/ideas.md",
+      "description": "Use when researching comparable YouTube outliers, competitors or what is working in a niche. Part of the YouTube God package.",
+      "deliverable": "A sourced comparable sample, observed patterns, limits and original feasible opportunities."
+    },
+    {
+      "command": "yt-retention",
+      "aliases": [
+        "retention"
+      ],
+      "reference": "references/analytics.md",
+      "description": "Use when interpreting a YouTube audience-retention curve or export. Part of the YouTube God package.",
+      "deliverable": "Measured observations, plausible explanations and a practical test; no causal certainty."
+    },
+    {
+      "command": "yt-shorts",
+      "aliases": [
+        "shorts",
+        "repurpose"
+      ],
+      "reference": "references/planning.md",
+      "description": "Use when finding or writing self-contained Shorts from a longer video. Part of the YouTube God package.",
+      "deliverable": "Requested adaptation candidates with standalone openings, payoffs and honest timing."
+    },
+    {
+      "command": "yt-seo",
+      "aliases": [
+        "seo",
+        "description",
+        "tags"
+      ],
+      "reference": "references/metadata.md",
+      "description": "Use when writing YouTube descriptions, tags or search-facing metadata. Part of the YouTube God package.",
+      "deliverable": "Accurate pasteable metadata and search intent where relevant."
+    },
+    {
+      "command": "yt-chapters",
+      "aliases": [
+        "chapters"
+      ],
+      "reference": "references/metadata.md",
+      "description": "Use when drafting or checking YouTube chapter labels and timestamps. Part of the YouTube God package.",
+      "deliverable": "Useful chapter labels with measured or explicitly estimated timing."
+    },
+    {
+      "command": "yt-audit",
+      "aliases": [
+        "audit"
+      ],
+      "reference": "references/analytics.md",
+      "description": "Use when auditing a YouTube channel, its positioning, videos or growth constraints. Part of the YouTube God package.",
+      "deliverable": "Prioritized evidence-backed findings, strengths actually observed and next actions."
+    },
+    {
+      "command": "yt-niche",
+      "aliases": [
+        "niche"
+      ],
+      "reference": "references/strategy.md",
+      "description": "Use when validating, comparing or narrowing a YouTube niche. Part of the YouTube God package.",
+      "deliverable": "A supported pursue/narrow/test/set-aside decision with uncertainties."
+    },
+    {
+      "command": "yt-position",
+      "aliases": [
+        "position",
+        "positioning",
+        "brand"
+      ],
+      "reference": "references/strategy.md",
+      "description": "Use when defining a YouTube channel's audience promise, pillars, identity or differentiation. Part of the YouTube God package.",
+      "deliverable": "A distinct positioning brief with optional names, description and visual-identity guidance."
+    },
+    {
+      "command": "yt-ideas",
+      "aliases": [
+        "ideas",
+        "idea"
+      ],
+      "reference": "references/ideas.md",
+      "description": "Use when generating or prioritizing original YouTube video premises and angles. Part of the YouTube God package.",
+      "deliverable": "Distinct feasible concept cards, supporting evidence and an editorial priority."
+    },
+    {
+      "command": "yt-hooks",
+      "aliases": [
+        "hooks",
+        "hook"
+      ],
+      "reference": "references/hooks.md",
+      "description": "Use when generating or auditing YouTube spoken openings, narrative hooks or visual hook briefs. Part of the YouTube God package.",
+      "deliverable": "Requested hook variants or a precise audit; no performance score or automatic winner."
+    },
+    {
+      "command": "yt-story",
+      "aliases": [
+        "story",
+        "storytelling"
+      ],
+      "reference": "references/storytelling.md",
+      "description": "Use when developing a YouTube narrative, protagonist, conflict, causal arc or earned ending. Part of the YouTube God package.",
+      "deliverable": "The requested story treatment, beat map or narrative revision."
+    },
+    {
+      "command": "yt-analyze",
+      "aliases": [
+        "analyze",
+        "analyse",
+        "reference"
+      ],
+      "reference": "references/analysis.md",
+      "description": "Use when studying a reference video, transcript, thumbnail or storytelling technique. Part of the YouTube God package.",
+      "deliverable": "An evidence-limited structural analysis and original transferable techniques."
+    },
+    {
+      "command": "yt-voice",
+      "aliases": [
+        "voice"
+      ],
+      "reference": "references/channels.md",
+      "description": "Use when defining or refining a YouTube narrator or presenter voice from preferences or samples. Part of the YouTube God package.",
+      "deliverable": "A grounded or explicitly provisional voice profile; no invented creator biography."
+    },
+    {
+      "command": "yt-channel",
+      "aliases": [
+        "channel",
+        "profile"
+      ],
+      "reference": "references/channels.md",
+      "description": "Use when creating, selecting, inspecting or updating an independent YouTube channel profile. Part of the YouTube God package.",
+      "deliverable": "The intended channel profile and confirmed/provisional settings, saved only when authorized."
+    },
+    {
+      "command": "yt-analytics",
+      "aliases": [
+        "analytics",
+        "performance"
+      ],
+      "reference": "references/analytics.md",
+      "description": "Use when interpreting YouTube reach, CTR, engagement, audience or revenue data. Part of the YouTube God package.",
+      "deliverable": "Observed performance, uncertainty and a measurable next experiment."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Local Python and editor files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Installed copies and generated packages
+.agents/
+.claude/
+dist/
+*.zip
+
+# Account configuration and personal channel data
+.env
+.env.*
+channels/*/
+local/

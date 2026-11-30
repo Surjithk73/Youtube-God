@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Retention"
+  short_description: "YouTube guidance: Retention tasks"
+  default_prompt: "Use $yt-retention to help with this YouTube task."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Shorts adaptations"
+  short_description: "YouTube guidance: Shorts adaptations tasks"
+  default_prompt: "Use $yt-shorts to help with this YouTube task."

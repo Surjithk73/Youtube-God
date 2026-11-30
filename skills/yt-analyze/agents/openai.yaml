@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Reference analysis"
+  short_description: "YouTube guidance: Reference analysis tasks"
+  default_prompt: "Use $yt-analyze to help with this YouTube task."

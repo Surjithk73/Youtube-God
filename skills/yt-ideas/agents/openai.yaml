@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Video ideas"
+  short_description: "YouTube guidance: Video ideas tasks"
+  default_prompt: "Use $yt-ideas to help with this YouTube task."

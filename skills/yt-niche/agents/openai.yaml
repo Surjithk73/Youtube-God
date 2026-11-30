@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Niche validation"
+  short_description: "YouTube guidance: Niche validation tasks"
+  default_prompt: "Use $yt-niche to help with this YouTube task."

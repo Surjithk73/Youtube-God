@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Edit guidance"
+  short_description: "YouTube guidance: Edit guidance tasks"
+  default_prompt: "Use $yt-edit to help with this YouTube task."

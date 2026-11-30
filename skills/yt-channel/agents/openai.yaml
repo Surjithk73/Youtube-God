@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Channel profiles"
+  short_description: "YouTube guidance: Channel profiles tasks"
+  default_prompt: "Use $yt-channel to help with this YouTube task."

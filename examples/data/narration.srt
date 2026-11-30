@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:12,000
+This is a synthetic demonstration transcript. First, name the question you want this example to answer.
+
+2
+00:00:14,000 --> 00:00:28,000
+Next, list the information you actually have. Keep observations separate from guesses about what caused them.
+
+3
+00:00:30,000 --> 00:00:44,000
+Now compare possible explanations. A useful example shows the limits of the evidence instead of inventing missing facts.
+
+4
+00:00:46,000 --> 00:01:00,000
+Finally, choose one small test and state what you would observe. This sample is not a real audience measurement.

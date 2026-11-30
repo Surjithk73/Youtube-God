@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Chapters"
+  short_description: "YouTube guidance: Chapters tasks"
+  default_prompt: "Use $yt-chapters to help with this YouTube task."

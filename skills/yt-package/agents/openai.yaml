@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Packaging"
+  short_description: "YouTube guidance: Packaging tasks"
+  default_prompt: "Use $yt-package to help with this YouTube task."

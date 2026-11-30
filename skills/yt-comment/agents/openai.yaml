@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Comments"
+  short_description: "YouTube guidance: Comments tasks"
+  default_prompt: "Use $yt-comment to help with this YouTube task."

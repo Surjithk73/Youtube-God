@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Performance analytics"
+  short_description: "YouTube guidance: Performance analytics tasks"
+  default_prompt: "Use $yt-analytics to help with this YouTube task."

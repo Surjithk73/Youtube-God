@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Competitors and outliers"
+  short_description: "YouTube guidance: Competitors and outliers tasks"
+  default_prompt: "Use $yt-viral to help with this YouTube task."

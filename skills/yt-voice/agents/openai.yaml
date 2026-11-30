@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube God: Narrator voice"
+  short_description: "YouTube guidance: Narrator voice tasks"
+  default_prompt: "Use $yt-voice to help with this YouTube task."
